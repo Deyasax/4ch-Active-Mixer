@@ -1,0 +1,31 @@
+* Local SPICE models for BBD-Simulation (4-Channel Active Audio Mixer)
+* Used by KiCad 10 simulator via Sim.Library = "models.lib"
+
+* Vishay 1N5819 Schottky Barrier Rectifier (datasheet-matched)
+.model D1N5819 D(Is=3.16u Rs=0.044 N=1.08 Bv=40 Ibv=100u Cjo=110p Vj=0.55 M=0.38 Tt=5n)
+
+* TI TL072 Single Op-Amp Section (datasheet-matched):
+*   Aol = 106 dB (2e5), GBW = 3.0 MHz, fp1 = 15 Hz, en = 18 nV/sqrt(Hz),
+*   Iq = 1.4 mA per amplifier, output clamp = Vrail +/- 1.5 V, Rout = 75 ohm
+.subckt TL072_AMP INP INN VCC VEE OUT
+I_Q VCC VEE 1.4m
+R_INP INP 0 1T
+R_INN INN 0 1T
+R_NOISE N_EN 0 19.6k
+E_NOISE INP_N INP N_EN 0 1.0
+G_1 0 N1 INP_N INN 1m
+R_1 N1 0 200Meg
+C_1 N1 0 53.0516p
+E_2 N2 0 N1 0 1.0
+R_2 N2 N3 1k
+C_2 N3 0 17.68p
+B_CLAMP N4 0 V = min(V(VCC)-1.5, max(V(VEE)+1.5, V(N3)))
+R_OUT N4 OUT 75
+.ends TL072_AMP
+
+* Dual DIP-8 / SOIC-8 wrapper matching KiCad Amplifier_Operational:TL072 pin numbering:
+*   1=OUTA  2=INA-  3=INA+  4=V-  5=INB+  6=INB-  7=OUTB  8=V+
+.subckt TL072_DUAL 1 2 3 4 5 6 7 8
+XU_A 3 2 8 4 1 TL072_AMP
+XU_B 5 6 8 4 7 TL072_AMP
+.ends TL072_DUAL

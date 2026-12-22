@@ -1,0 +1,22 @@
+# KiCad lock, backup, and history files
+*.lck
+~*.lck
+.history/
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+fp-info-cache
+
+# Local KiCad window / display state
+*.kicad_prl
+
+# Generated SPICE / simulation temporary files
+*.raw
+*.log
+*.cir
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
