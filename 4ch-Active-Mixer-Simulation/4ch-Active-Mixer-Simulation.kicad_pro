@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BBD-Simulation.kicad_pro",
+    "filename": "4ch-Active-Mixer-Simulation.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -659,7 +659,7 @@
         "version": 0
       },
       "model_mode": 4,
-      "workbook_filename": "BBD-Simulation.wbk"
+      "workbook_filename": "4ch-Active-Mixer-Simulation.wbk"
     },
     "page_layout_descr_file": "",
     "plot_directory": "",
@@ -668,8 +668,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BBD-Simulation.kicad_sch",
-        "name": "BBD-Simulation",
+        "filename": "4ch-Active-Mixer-Simulation.kicad_sch",
+        "name": "4ch-Active-Mixer-Simulation",
         "uuid": "57406b98-5611-4a2b-9609-f64582feece8"
       }
     ],
@@ -679,7 +679,7 @@
   "sheets": [
     [
       "57406b98-5611-4a2b-9609-f64582feece8",
-      "BBD-Simulation"
+      "4ch-Active-Mixer-Simulation"
     ]
   ],
   "text_variables": {},

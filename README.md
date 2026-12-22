@@ -1,4 +1,4 @@
-# BBD — 4-Channel Active Audio Mixer
+# 4ch-Active-Mixer
 
 A compact, low-noise **4-channel active audio mixer** designed and simulated in **KiCad 10**, built around a single **TL072** dual JFET-input operational amplifier powered from a **±15 V** dual supply.
 
@@ -32,21 +32,21 @@ Simulated with `1N5819` diode models, a datasheet-matched `TL072` dual op-amp ma
 
 ```text
 .
-├── BBD/                       # Main KiCad 10 hardware project (schematic + routed PCB)
-│   ├── BBD.kicad_pro
-│   ├── BBD.kicad_sch          # 0 ERC errors / 0 warnings
-│   └── BBD.kicad_pcb          # 0 DRC errors / 0 warnings / 0 unconnected
-├── BBD-Simulation/            # Standalone KiCad 10 SPICE simulation project
-│   ├── BBD-Simulation.kicad_pro
-│   ├── BBD-Simulation.kicad_sch
-│   ├── BBD-Simulation.wbk     # Saved OP, AC, and TRAN simulator analyses
-│   ├── models.lib             # Local TL072_DUAL & 1N5819 SPICE models (relative path)
-│   └── Values/                # KiCad simulator verification screenshots
+├── 4ch-Active-Mixer/                           # Main KiCad 10 hardware project (schematic + routed PCB)
+│   ├── 4ch-Active-Mixer.kicad_pro
+│   ├── 4ch-Active-Mixer.kicad_sch              # 0 ERC errors / 0 warnings
+│   └── 4ch-Active-Mixer.kicad_pcb              # 0 DRC errors / 0 warnings / 0 unconnected
+├── 4ch-Active-Mixer-Simulation/                # Standalone KiCad 10 SPICE simulation project
+│   ├── 4ch-Active-Mixer-Simulation.kicad_pro
+│   ├── 4ch-Active-Mixer-Simulation.kicad_sch
+│   ├── 4ch-Active-Mixer-Simulation.wbk         # Saved OP, AC, and TRAN simulator analyses
+│   ├── models.lib                              # Local TL072_DUAL & 1N5819 SPICE models (relative path)
+│   └── Values/                                 # KiCad simulator verification screenshots
 ├── manufacturing/
-│   ├── BBD-gerbers.zip        # Ready-to-order 2-layer Gerbers + Excellon drill files
-│   ├── BBD-BOM.csv            # Grouped Bill of Materials
-│   └── BBD.step               # 3D bare PCB STEP export
-├── docs/images/               # Exported schematic & PCB renders
+│   ├── 4ch-Active-Mixer-gerbers.zip            # Ready-to-order 2-layer Gerbers + Excellon drill files
+│   ├── 4ch-Active-Mixer-BOM.csv                # Grouped Bill of Materials
+│   └── 4ch-Active-Mixer.step                   # 3D bare PCB STEP export
+├── docs/images/                                # Exported schematic & PCB renders
 ├── LICENSE
 └── README.md
 ```
@@ -71,22 +71,22 @@ Simulated with `1N5819` diode models, a datasheet-matched `TL072` dual op-amp ma
 
 | DC Operating Point | 20 Hz – 20 kHz Flatness (`0.635 dB`) |
 |---|---|
-| ![DC Operating Point](BBD-Simulation/Values/Dc-point.png) | ![20 Hz - 20 kHz Flatness](BBD-Simulation/Values/Flatness.png) |
+| ![DC Operating Point](4ch-Active-Mixer-Simulation/Values/Dc-point.png) | ![20 Hz - 20 kHz Flatness](4ch-Active-Mixer-Simulation/Values/Flatness.png) |
 
 | −3 dB Bandwidth (`7.88 Hz – 581 kHz`) | 4-Channel Transient Summing |
 |---|---|
-| ![Bandwidth](BBD-Simulation/Values/Flatness%20and%20bw.png) | ![Transient Summing](BBD-Simulation/Values/Trans.png) |
+| ![Bandwidth](4ch-Active-Mixer-Simulation/Values/Flatness%20and%20bw.png) | ![Transient Summing](4ch-Active-Mixer-Simulation/Values/Trans.png) |
 
 ### Running the Simulation Locally
-1. Open `BBD-Simulation/BBD-Simulation.kicad_pro` in **KiCad 10**.
-2. Open the schematic (`BBD-Simulation.kicad_sch`) and click **Inspect → Simulator**.
-3. `models.lib` is referenced by relative path and `BBD-Simulation.wbk` contains the saved **OP**, **AC**, and **TRAN** analyses — just press **Run**.
+1. Open `4ch-Active-Mixer-Simulation/4ch-Active-Mixer-Simulation.kicad_pro` in **KiCad 10**.
+2. Open the schematic (`4ch-Active-Mixer-Simulation.kicad_sch`) and click **Inspect → Simulator**.
+3. `models.lib` is referenced by relative path and `4ch-Active-Mixer-Simulation.wbk` contains the saved **OP**, **AC**, and **TRAN** analyses — just press **Run**.
 
 ---
 
 ## Bill of Materials
 
-Full CSV available at [`manufacturing/BBD-BOM.csv`](manufacturing/BBD-BOM.csv):
+Full CSV available at [`manufacturing/4ch-Active-Mixer-BOM.csv`](manufacturing/4ch-Active-Mixer-BOM.csv):
 
 | Designator | Value | Qty | Footprint | Notes |
 |---|---|---:|---|---|
@@ -107,7 +107,7 @@ Full CSV available at [`manufacturing/BBD-BOM.csv`](manufacturing/BBD-BOM.csv):
 
 ## Manufacturing
 
-Upload [`manufacturing/BBD-gerbers.zip`](manufacturing/BBD-gerbers.zip) (or download it from the **v1.0.0** GitHub Release) directly to your preferred PCB fab (JLCPCB, PCBWay, OSH Park, etc.):
+Upload [`manufacturing/4ch-Active-Mixer-gerbers.zip`](manufacturing/4ch-Active-Mixer-gerbers.zip) (or download it from the **v1.0.0** GitHub Release) directly to your preferred PCB fab (JLCPCB, PCBWay, OSH Park, etc.):
 - **Layers**: 2
 - **Dimensions**: `100 × 80 mm`
 - **Thickness**: `1.6 mm` FR-4, 1 oz copper

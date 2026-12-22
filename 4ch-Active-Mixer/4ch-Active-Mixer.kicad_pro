@@ -507,7 +507,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BBD.kicad_pro",
+    "filename": "4ch-Active-Mixer.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -675,8 +675,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BBD.kicad_sch",
-        "name": "BBD",
+        "filename": "4ch-Active-Mixer.kicad_sch",
+        "name": "4ch-Active-Mixer",
         "uuid": "57406b98-5611-4a2b-9609-f64582feece8"
       }
     ],
@@ -686,7 +686,7 @@
   "sheets": [
     [
       "57406b98-5611-4a2b-9609-f64582feece8",
-      "BBD"
+      "4ch-Active-Mixer"
     ]
   ],
   "text_variables": {},

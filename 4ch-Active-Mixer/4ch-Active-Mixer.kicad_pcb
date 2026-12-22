@@ -144,7 +144,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/f6b0d8db-4337-43ca-ac56-8f4f1fea529f")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -512,7 +512,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/62eca13f-537e-4d32-9db3-96af3501131f")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -920,7 +920,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/edf9bbd1-7995-4330-aa58-85d56e303783")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1155,7 +1155,7 @@
 		(property ki_fp_filters "Potentiometer*")
 		(path "/71773bcd-ed90-4e07-a91b-d71df558f058")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1477,7 +1477,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/f1b9eef4-8f38-4d8a-a39d-a8b01bf54d32")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1845,7 +1845,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/aa4cae3c-7b21-472f-811b-0e7993357736")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3207,7 +3207,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/454cdca4-83fc-4494-a2f2-6462352e7d91")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3398,7 +3398,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/1db1f423-51fc-4365-856e-0727b69f59f5")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3578,7 +3578,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c6e1c17a-75a1-4974-b724-802992947719")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3758,7 +3758,7 @@
 		(property ki_fp_filters "D*DO?41*")
 		(path "/f47a8162-9827-4b46-9956-1ca218b00f6c")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4026,7 +4026,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/88ff2915-427b-48d1-a234-1c6ab1f17c2c")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4394,7 +4394,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e8fd7d04-2a4a-4221-94fc-8e1095c4dc70")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4638,7 +4638,7 @@
 		(property ki_fp_filters "Potentiometer*")
 		(path "/81a3f3a4-ee34-4d09-9062-9b04b8e8147c")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4968,7 +4968,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/103d85e1-b8fa-4a83-b55e-e3b43863ef6d")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5159,7 +5159,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/438cc5da-4638-4a82-8b0a-d1e203ee4754")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5310,7 +5310,7 @@
 		(property ki_fp_filters "D*DO?41*")
 		(path "/137dce5b-91c5-4254-8b55-5d6908dc9177")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5630,7 +5630,7 @@
 		(property ki_fp_filters "Potentiometer*")
 		(path "/fd2b061f-60ca-4be5-9b1c-a58981dd91c9")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5960,7 +5960,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d333f415-1e3a-4c00-afcf-a3a7010d3905")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6151,7 +6151,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8358540b-8d4a-4f26-a9de-85b07cbcfb62")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6331,7 +6331,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e6b5260f-3439-4f5b-9cb3-7c69dd196d49")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6522,7 +6522,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/774eeb45-17c4-4f91-8e0e-bcdbe949dd47")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7884,7 +7884,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/487c5b56-94de-4462-8a5f-31d7b399d8ba")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8075,7 +8075,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5d1823dc-92cb-4760-b3bd-d22f23c9c6d0")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8275,7 +8275,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c340c083-962d-4af2-a41b-88735a48d2cc")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8458,7 +8458,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/9526bd63-db65-4b10-9f69-a85765d3152c")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8818,7 +8818,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/83778d9f-dfaf-4bb5-a85d-3f0ff00d46ee")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9186,7 +9186,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0b97ec07-6b10-4faf-a1cf-2a48fa477c48")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9366,7 +9366,7 @@
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*")
 		(path "/a002b02f-07cd-413b-b87b-53754041916e")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9687,7 +9687,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c463cca8-f7bb-4c08-8d40-f4f9b05b829f")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9878,7 +9878,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/73ef0006-52f5-4587-9d1f-0d30867bb685")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10113,7 +10113,7 @@
 		(property ki_fp_filters "Potentiometer*")
 		(path "/644ad55a-86fe-4a71-8c9a-ff60d67655c5")
 		(sheetname "/")
-		(sheetfile "BBD.kicad_sch")
+		(sheetfile "4ch-Active-Mixer.kicad_sch")
 		(units
 			(unit
 				(name "A")

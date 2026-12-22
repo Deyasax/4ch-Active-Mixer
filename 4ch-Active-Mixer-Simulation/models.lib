@@ -1,4 +1,4 @@
-* Local SPICE models for BBD-Simulation (4-Channel Active Audio Mixer)
+* Local SPICE models for 4ch-Active-Mixer-Simulation (4-Channel Active Audio Mixer)
 * Used by KiCad 10 simulator via Sim.Library = "models.lib"
 
 * Vishay 1N5819 Schottky Barrier Rectifier (datasheet-matched)
