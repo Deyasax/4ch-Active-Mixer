@@ -42,6 +42,10 @@ Simulated with `1N5819` diode models, a datasheet-matched `TL072` dual op-amp ma
 │   ├── 4ch-Active-Mixer-Simulation.wbk         # Saved OP, AC, and TRAN simulator analyses
 │   ├── models.lib                              # Local TL072_DUAL & 1N5819 SPICE models (relative path)
 │   └── Values/                                 # KiCad simulator verification screenshots
+├── manufacturing/
+│   ├── 4ch-Active-Mixer-gerbers.zip            # Ready-to-order 2-layer fabrication ZIP (Gerbers + drill)
+│   ├── 4ch-Active-Mixer-BOM.csv                # Grouped Bill of Materials
+│   └── 4ch-Active-Mixer.step                   # 3D bare PCB STEP export
 ├── docs/images/                                # Exported schematic & PCB renders
 ├── LICENSE
 └── README.md
@@ -82,6 +86,8 @@ Simulated with `1N5819` diode models, a datasheet-matched `TL072` dual op-amp ma
 
 ## Bill of Materials
 
+Full CSV available at [`manufacturing/4ch-Active-Mixer-BOM.csv`](manufacturing/4ch-Active-Mixer-BOM.csv):
+
 | Designator | Value | Qty | Footprint | Notes |
 |---|---|---:|---|---|
 | `U1` | `TL072` | 1 | `DIP-8_W7.62mm` | Dual low-noise JFET op-amp (socket optional) |
@@ -96,6 +102,15 @@ Simulated with `1N5819` diode models, a datasheet-matched `TL072` dual op-amp ma
 | `R4–R7` | `A10k` | 4 | `Potentiometer_Alps_RK09K_Single_Vertical` | 10 kΩ audio (log) taper channel pots |
 | `J1–J5` | `AudioJack2` | 5 | `Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical` | 3.5 mm mono TS jacks (`J1–J4` in, `J5` out) |
 | `J6` | `Conn_01x03_Pin` | 1 | `TerminalBlock_Phoenix_MKDS-1,5-3-5.08` | 3-pin 5.08 mm power header (`+15V / GND / -15V`) |
+
+---
+
+## Fabrication Files
+
+Download from the [**v1.0.0** Release](https://github.com/Deyasax/4ch-Active-Mixer/releases/tag/v1.0.0) or directly from [`manufacturing/`](manufacturing/):
+- [`manufacturing/4ch-Active-Mixer-gerbers.zip`](manufacturing/4ch-Active-Mixer-gerbers.zip) — 2-layer PCB files (`100 × 80 mm`, `1.6 mm` FR-4, 1 oz copper, HASL or ENIG)
+- [`manufacturing/4ch-Active-Mixer-BOM.csv`](manufacturing/4ch-Active-Mixer-BOM.csv) — Grouped Bill of Materials
+- [`manufacturing/4ch-Active-Mixer.step`](manufacturing/4ch-Active-Mixer.step) — 3D PCB STEP model
 
 ---
 
