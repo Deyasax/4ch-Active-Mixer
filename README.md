@@ -6,7 +6,7 @@ A compact, low-noise **4-channel active audio mixer** designed and simulated in 
 - **Stage 2 (`U1B`)**: Unity-gain inverting amplifier (`R12 = R10 = 10 kΩ`) that restores non-inverting output polarity while keeping Stage 2 thermal noise low.
 - **Output stage**: `1 kΩ` build-out resistor (`R11`), `47 µF` bipolar (non-polarized) coupling capacitor (`C9`), and `100 kΩ` output bleed resistor (`R13`).
 - **Power supply protection**: `1N5819` Schottky reverse-polarity protection diodes (`D1`, `D2`), `10 µF` bulk electrolytics (`C7`, `C8`), and `100 nF` local ceramic decoupling (`C5`, `C6`).
-- **PCB**: `100 × 80 mm` 2-layer through-hole board with a continuous bottom-layer (`B.Cu`) ground plane, passing KiCad ERC and DRC with **0 errors, 0 warnings, 0 unconnected items, and 0 schematic parity issues**.
+- **PCB**: `100 × 80 mm` 2-layer through-hole board with `4 × M3` corner mounting holes and a continuous bottom-layer (`B.Cu`) ground plane, passing KiCad ERC and DRC with **0 errors, 0 warnings, and 0 unconnected items**.
 
 ---
 
@@ -35,7 +35,8 @@ Simulated with `1N5819` diode models, a datasheet-matched `TL072` dual op-amp ma
 ├── 4ch-Active-Mixer/                           # Main KiCad 10 hardware project (schematic + routed PCB)
 │   ├── 4ch-Active-Mixer.kicad_pro
 │   ├── 4ch-Active-Mixer.kicad_sch              # 0 ERC errors / 0 warnings
-│   └── 4ch-Active-Mixer.kicad_pcb              # 0 DRC errors / 0 warnings / 0 unconnected
+│   ├── 4ch-Active-Mixer.kicad_pcb              # 0 DRC errors / 0 warnings / 0 unconnected
+│   └── 3dmodels/                               # Local 3D STEP models (WQP-PJ398SM jacks & ALPS RK09K pots)
 ├── 4ch-Active-Mixer-Simulation/                # Standalone KiCad 10 SPICE simulation project
 │   ├── 4ch-Active-Mixer-Simulation.kicad_pro
 │   ├── 4ch-Active-Mixer-Simulation.kicad_sch
@@ -43,9 +44,9 @@ Simulated with `1N5819` diode models, a datasheet-matched `TL072` dual op-amp ma
 │   ├── models.lib                              # Local TL072_DUAL & 1N5819 SPICE models (relative path)
 │   └── Values/                                 # KiCad simulator verification screenshots
 ├── manufacturing/
-│   ├── 4ch-Active-Mixer-gerbers.zip            # Ready-to-order 2-layer fabrication ZIP (Gerbers + drill)
+│   ├── 4ch-Active-Mixer-gerbers.zip            # Ready-to-order 2-layer fabrication ZIP (Gerbers + PTH/NPTH drills)
 │   ├── 4ch-Active-Mixer-BOM.csv                # Grouped Bill of Materials
-│   └── 4ch-Active-Mixer.step                   # 3D bare PCB STEP export
+│   └── 4ch-Active-Mixer.step                   # Full 3D populated PCB STEP assembly export
 ├── docs/images/                                # Exported schematic & PCB renders
 ├── LICENSE
 └── README.md

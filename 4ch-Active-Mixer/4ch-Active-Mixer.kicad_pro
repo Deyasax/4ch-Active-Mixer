@@ -60,13 +60,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.3,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.3,
+          "thermal_relief_spoke_width": 0.4
         }
       },
       "diff_pair_dimensions": [
@@ -146,9 +146,9 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.2,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -247,6 +247,14 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.65,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.7,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -675,18 +683,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "4ch-Active-Mixer.kicad_sch",
-        "name": "4ch-Active-Mixer",
+        "filename": "BBD.kicad_sch",
+        "name": "BBD",
         "uuid": "57406b98-5611-4a2b-9609-f64582feece8"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-6,C1-9,D1-2,J1-6,R1-13,U1-2",
+    "used_designators": "#FLG1-3,#PWR1-6,C1-9,D1-3,J1-6,R1-13,U1-2",
     "variants": []
   },
   "sheets": [
     [
       "57406b98-5611-4a2b-9609-f64582feece8",
-      "4ch-Active-Mixer"
+      "BBD"
     ]
   ],
   "text_variables": {},
