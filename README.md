@@ -2,6 +2,8 @@
 
 A compact, low-noise **4-channel active audio mixer** designed and simulated in **KiCad 10**, built around a single **TL072** dual JFET-input operational amplifier powered from a **±15 V** dual supply.
 
+> **Hardware Status:** Rev 1 — electrically simulated in KiCad/Ngspice and ERC/DRC-verified; not yet fabricated or bench-tested.
+
 - **Stage 1 (`U1A`)**: 4-channel inverting summing amplifier (`100 kΩ` summing & feedback resistors, `A10k` logarithmic channel level pots, `2.2 µF` WIMA MKS2 film input coupling caps).
 - **Stage 2 (`U1B`)**: Unity-gain inverting amplifier (`R12 = R10 = 10 kΩ`) that restores non-inverting output polarity while keeping Stage 2 thermal noise low.
 - **Output stage**: `1 kΩ` build-out resistor (`R11`), `47 µF` bipolar (non-polarized) coupling capacitor (`C9`), and `100 kΩ` output bleed resistor (`R13`).
@@ -115,6 +117,9 @@ Download from the [**v1.0.0** Release](https://github.com/Deyasax/4ch-Active-Mix
 
 ---
 
-## License
+## License & Credits
 
-Released under the [MIT License](LICENSE).
+* **Circuit, PCB, Simulation & Documentation:** Released under the [MIT License](LICENSE).
+* **Bundled 3D STEP Models** (retain their original upstream licenses):
+  * `WQP-PJ398SM.step` (3.5 mm vertical jack) — from [4ms/4ms-kicad-lib](https://github.com/4ms/4ms-kicad-lib) (Unlicense)
+  * `ALPS-RK09K.step` (Alps RK09K vertical potentiometer) — from [dhaillant/kicad-3dmodels](https://github.com/dhaillant/kicad-3dmodels) (GPL-3.0)
